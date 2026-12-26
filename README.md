@@ -80,3 +80,12 @@ bcrypt (12 rounds) · JWT in httpOnly + Secure + SameSite cookie (not localStora
 - There is no admin UI yet; manage products with Postman (Module 3 adds a dashboard).
 - Cart button is disabled until Module 2.
 - Automated tests are not included yet (Module 4). Use `TESTING.md` for the manual checklist.
+
+## Git Workflow
+
+This project uses feature branches for development.
+
+- `main`: Stable project branch.
+- `feature/*`: Separate branches for new features or improvements.
+- Changes are committed on feature branches.
+- Pull Requests are used to review and merge changes into `main`.
